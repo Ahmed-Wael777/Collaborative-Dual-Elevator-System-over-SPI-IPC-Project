@@ -1,0 +1,3 @@
+E:/Embedded/finalproject-collaborative-dual-elevator-system-over-spi-ipc-sbe27_embedded_project_spring26_team19/build/CMakeFiles/stm32-sec6.dir
+E:/Embedded/finalproject-collaborative-dual-elevator-system-over-spi-ipc-sbe27_embedded_project_spring26_team19/build/CMakeFiles/edit_cache.dir
+E:/Embedded/finalproject-collaborative-dual-elevator-system-over-spi-ipc-sbe27_embedded_project_spring26_team19/build/CMakeFiles/rebuild_cache.dir

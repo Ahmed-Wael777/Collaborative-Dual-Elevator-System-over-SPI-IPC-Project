@@ -1,0 +1,55 @@
+{
+	"kind" : "toolchains",
+	"toolchains" : 
+	[
+		{
+			"compiler" : 
+			{
+				"commandFragment" : "-fdata-sections -ffunction-sections -fsigned-char -fmessage-length=0 -ffreestanding",
+				"id" : "GNU",
+				"implicit" : {},
+				"path" : "C:/Users/modyw/OneDrive/Desktop/ARM/bin/arm-none-eabi-gcc.exe",
+				"version" : ""
+			},
+			"language" : "ASM",
+			"sourceFileExtensions" : 
+			[
+				"s",
+				"S",
+				"asm"
+			]
+		},
+		{
+			"compiler" : 
+			{
+				"commandFragment" : "-fdata-sections -ffunction-sections -fsigned-char -fmessage-length=0 -ffreestanding",
+				"id" : "GNU",
+				"implicit" : 
+				{
+					"includeDirectories" : 
+					[
+						"C:/Users/modyw/OneDrive/Desktop/ARM/lib/gcc/arm-none-eabi/15.2.1/include",
+						"C:/Users/modyw/OneDrive/Desktop/ARM/lib/gcc/arm-none-eabi/15.2.1/include-fixed",
+						"C:/Users/modyw/OneDrive/Desktop/ARM/arm-none-eabi/include"
+					],
+					"linkDirectories" : [],
+					"linkFrameworkDirectories" : [],
+					"linkLibraries" : []
+				},
+				"path" : "C:/Users/modyw/OneDrive/Desktop/ARM/bin/arm-none-eabi-gcc.exe",
+				"version" : "15.2.1"
+			},
+			"language" : "C",
+			"sourceFileExtensions" : 
+			[
+				"c",
+				"m"
+			]
+		}
+	],
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 1
+	}
+}

@@ -1,0 +1,1024 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-exit.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o (exit)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-exit.o) (__stdio_exit_handler)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fwalk.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o) (_fwalk_sglue)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-stdio.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o) (__sread)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-memset.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o (memset)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-closer.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-stdio.o) (_close_r)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-reent.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-closer.o) (errno)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-impure.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-reent.o) (_impure_ptr)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lseekr.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-stdio.o) (_lseek_r)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-readr.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-stdio.o) (_read_r)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-writer.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-stdio.o) (_write_r)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-init.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o (__libc_init_array)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-freer.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-reent.o) (_free_r)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mallocr.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o) (_malloc_r)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mlock.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-freer.o) (__malloc_lock)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fflush.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o) (_fflush_r)
+C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+                              C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mallocr.o) (_sbrk_r)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crti.o
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crti.o
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crti.o
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+ .data.__dso_handle
+                0x00000000        0x4 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+ .text          0x00000000       0x7c C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o
+ .ARM.extab     0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o
+ .ARM.exidx     0x00000000       0x10 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o
+ .debug_line_str
+                0x00000000       0xd7 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o
+ .ARM.attributes
+                0x00000000       0x1c C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o
+ .text          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .text.Adc_SetSampleTime
+                0x00000000       0x8c CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .text.Adc_SetSequence
+                0x00000000       0x7c CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .text.Adc_Init
+                0x00000000       0x50 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .text.Adc_StartConversion
+                0x00000000       0x24 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .text.Adc_StopConversion
+                0x00000000       0x1c CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .text.Adc_ConfigSingleChannel_OneShot
+                0x00000000       0x74 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .text.Adc_ReadSingleChannel
+                0x00000000       0x28 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .text.Adc_ReadSingleChannelAsync
+                0x00000000       0x58 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .text.Adc_ConfigScanGroup_Continuous
+                0x00000000       0xa8 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .text.Adc_ScanChannelGroup
+                0x00000000       0x50 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .text.Adc_ScanChannelGroupAsync
+                0x00000000       0x6c CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .text          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+ .data.ExtiLineNumberNvicMap
+                0x00000000       0x10 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+ .text.Exti_Init
+                0x00000000      0x120 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+ .text.Exti_Enable
+                0x00000000       0x64 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+ .text.Exti_Disable
+                0x00000000       0x68 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+ .text          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .data.addressMap
+                0x00000000       0x10 CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .text.Gpio_Init
+                0x00000000       0xd4 CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .text.Gpio_WritePin
+                0x00000000       0x7c CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .text.Gpio_ReadPin
+                0x00000000       0x4c CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .text.Gpio_SetAF
+                0x00000000       0x94 CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .debug_info    0x00000000      0x33f CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .debug_abbrev  0x00000000      0x126 CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .debug_loc     0x00000000      0x170 CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .debug_aranges
+                0x00000000       0x38 CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .debug_ranges  0x00000000       0x28 CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .debug_line    0x00000000      0x28c CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .debug_str     0x00000000      0x356 CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .comment       0x00000000       0x46 CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .debug_frame   0x00000000       0xb4 CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .ARM.attributes
+                0x00000000       0x2e CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+ .text          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .text.Lcd_SendNibble
+                0x00000000       0x80 CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .text.Lcd_SendByte
+                0x00000000       0x44 CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .text.Lcd_Init
+                0x00000000       0xbe CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .text.Lcd_SendCommand
+                0x00000000       0x1c CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .text.Lcd_SendData
+                0x00000000       0x1c CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .text.Lcd_Clear
+                0x00000000       0x14 CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .text.Lcd_SetCursor
+                0x00000000       0x38 CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .text.Lcd_Print
+                0x00000000       0x3e CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .text.Lcd_PrintInt
+                0x00000000      0x110 CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .text.Lcd_PrintTemp
+                0x00000000       0x68 CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .debug_info    0x00000000      0x37e CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .debug_abbrev  0x00000000      0x131 CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .debug_loc     0x00000000      0x2d8 CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .debug_aranges
+                0x00000000       0x68 CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .debug_ranges  0x00000000       0x58 CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .debug_line    0x00000000      0x3db CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .debug_str     0x00000000      0x36a CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .comment       0x00000000       0x46 CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .debug_frame   0x00000000      0x168 CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .ARM.attributes
+                0x00000000       0x2e CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+ .text          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Lib/Utils.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Lib/Utils.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Lib/Utils.c.obj
+ .text.delay_ms
+                0x00000000       0x30 CMakeFiles/stm32-sec6.dir/Lib/Utils.c.obj
+ .debug_info    0x00000000       0xb9 CMakeFiles/stm32-sec6.dir/Lib/Utils.c.obj
+ .debug_abbrev  0x00000000       0x75 CMakeFiles/stm32-sec6.dir/Lib/Utils.c.obj
+ .debug_loc     0x00000000       0x5c CMakeFiles/stm32-sec6.dir/Lib/Utils.c.obj
+ .debug_aranges
+                0x00000000       0x20 CMakeFiles/stm32-sec6.dir/Lib/Utils.c.obj
+ .debug_ranges  0x00000000       0x10 CMakeFiles/stm32-sec6.dir/Lib/Utils.c.obj
+ .debug_line    0x00000000       0xd8 CMakeFiles/stm32-sec6.dir/Lib/Utils.c.obj
+ .debug_str     0x00000000      0x247 CMakeFiles/stm32-sec6.dir/Lib/Utils.c.obj
+ .comment       0x00000000       0x46 CMakeFiles/stm32-sec6.dir/Lib/Utils.c.obj
+ .debug_frame   0x00000000       0x38 CMakeFiles/stm32-sec6.dir/Lib/Utils.c.obj
+ .ARM.attributes
+                0x00000000       0x2e CMakeFiles/stm32-sec6.dir/Lib/Utils.c.obj
+ .text          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+ .text.Nvic_EnableIrq
+                0x00000000       0x40 CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+ .text.Nvic_DisableIrq
+                0x00000000       0x40 CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+ .debug_info    0x00000000      0x14e CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+ .debug_abbrev  0x00000000       0xc1 CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+ .debug_loc     0x00000000       0xb8 CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+ .debug_aranges
+                0x00000000       0x28 CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+ .debug_ranges  0x00000000       0x18 CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+ .debug_line    0x00000000      0x16e CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+ .debug_str     0x00000000      0x297 CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+ .comment       0x00000000       0x46 CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+ .debug_frame   0x00000000       0x60 CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+ .ARM.attributes
+                0x00000000       0x2e CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+ .text          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .data.Pwm_BaseAddresses
+                0x00000000       0x10 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .text.Pwm_Init
+                0x00000000      0x104 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .text.Pwm_SetDutyPercent
+                0x00000000       0x68 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .text.Pwm_Start
+                0x00000000       0x4c CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .text.Pwm_Stop
+                0x00000000       0x50 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .debug_info    0x00000000      0x3b8 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .debug_abbrev  0x00000000      0x100 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .debug_loc     0x00000000      0x170 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .debug_aranges
+                0x00000000       0x38 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .debug_ranges  0x00000000       0x28 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .debug_line    0x00000000      0x283 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .debug_str     0x00000000      0x328 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .comment       0x00000000       0x46 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .debug_frame   0x00000000       0xb4 CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .ARM.attributes
+                0x00000000       0x2e CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+ .text          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .text.Rcc_Init
+                0x00000000       0x1c CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .text.Rcc_Enable
+                0x00000000       0xa8 CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .text.Rcc_Disable
+                0x00000000       0xa8 CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .debug_info    0x00000000      0x131 CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .debug_abbrev  0x00000000       0x88 CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .debug_loc     0x00000000       0xfc CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .debug_aranges
+                0x00000000       0x30 CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .debug_ranges  0x00000000       0x20 CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .debug_line    0x00000000      0x18a CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .debug_str     0x00000000      0x28b CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .comment       0x00000000       0x46 CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .debug_frame   0x00000000       0x80 CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .ARM.attributes
+                0x00000000       0x2e CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+ .text          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .text.RB_Init  0x00000000       0x2a CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .text.RB_Dequeue
+                0x00000000       0x50 CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .text.RB_Peek  0x00000000       0x1c CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .text.RB_IsEmpty
+                0x00000000       0x22 CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .text.RB_Available
+                0x00000000       0x18 CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .text.RB_Flush
+                0x00000000       0x2a CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .text          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+ .text.Spi1_Init
+                0x00000000       0xe8 CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+ .text.Spi1_TransmitReceiveByte
+                0x00000000       0x4c CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+ .debug_info    0x00000000      0x20d CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+ .debug_abbrev  0x00000000       0xf0 CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+ .debug_loc     0x00000000       0xac CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+ .debug_aranges
+                0x00000000       0x28 CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+ .debug_ranges  0x00000000       0x18 CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+ .debug_line    0x00000000      0x356 CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+ .debug_str     0x00000000      0x2e1 CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+ .comment       0x00000000       0x46 CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+ .debug_frame   0x00000000       0x5c CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+ .ARM.attributes
+                0x00000000       0x2e CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+ .text          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .text.Tc72_Init
+                0x00000000       0x1c CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .text.Tc72_RegisterWrite
+                0x00000000       0x3a CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .text.Tc72_RegisterRead
+                0x00000000       0x30 CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .debug_info    0x00000000      0x159 CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .debug_abbrev  0x00000000       0xaf CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .debug_loc     0x00000000       0xf0 CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .debug_aranges
+                0x00000000       0x30 CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .debug_ranges  0x00000000       0x20 CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .debug_line    0x00000000      0x1e3 CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .debug_str     0x00000000      0x2a3 CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .comment       0x00000000       0x46 CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .debug_frame   0x00000000       0x7c CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .ARM.attributes
+                0x00000000       0x2e CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+ .text          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .data.Timer_NvicIrq
+                0x00000000        0x4 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .text.Timer_GetPeripheral
+                0x00000000       0x24 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .text.Timer_Init
+                0x00000000       0x4e CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .text.Timer_Start
+                0x00000000       0x28 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .text.Timer_Stop
+                0x00000000       0x28 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .text.Timer_DelayMs
+                0x00000000       0x94 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .text.Timer_DelayMsAsync
+                0x00000000       0xa8 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .text.Timer_OcToggleInit
+                0x00000000      0x10c CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .text          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .text.Usart1_Init
+                0x00000000       0x88 CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .text.Usart1_TransmitByte
+                0x00000000       0x4c CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .text.Usart1_TransmitString
+                0x00000000       0x4c CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .text.Usart1_ReceiveByte
+                0x00000000       0x24 CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .text.Usart1_GetByte
+                0x00000000       0x20 CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .bss.idx       0x00000000        0x4 CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .text.Usart1_ReadLine
+                0x00000000       0xf8 CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .text          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/src/main.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/src/main.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/src/main.c.obj
+ .text          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .data.SystemCoreClock
+                0x00000000        0x4 CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .rodata.AHBPrescTable
+                0x00000000       0x10 CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .rodata.APBPrescTable
+                0x00000000        0x8 CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .text.SystemInit
+                0x00000000       0x5c CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .text.SystemCoreClockUpdate
+                0x00000000      0x100 CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .debug_info    0x00000000      0x5af CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .debug_abbrev  0x00000000      0x115 CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .debug_loc     0x00000000       0xa0 CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .debug_aranges
+                0x00000000       0x28 CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .debug_ranges  0x00000000       0x18 CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .debug_line    0x00000000      0x352 CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .debug_str     0x00000000      0x442 CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .comment       0x00000000       0x46 CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .debug_frame   0x00000000       0x58 CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .ARM.attributes
+                0x00000000       0x2e CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+ .text          0x00000000       0x14 CMakeFiles/stm32-sec6.dir/STM32-base/startup/STM32F4xx/STM32F401xE.s.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32-sec6.dir/STM32-base/startup/STM32F4xx/STM32F401xE.s.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32-sec6.dir/STM32-base/startup/STM32F4xx/STM32F401xE.s.obj
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-exit.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-exit.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-exit.o)
+ .text.exit     0x00000000       0x24 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-exit.o)
+ .debug_frame   0x00000000       0x28 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-exit.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-exit.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .text.std      0x00000000       0x6c C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .text.stdio_exit_handler
+                0x00000000       0x18 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .text.cleanup_stdio
+                0x00000000       0x40 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .text.__fp_lock
+                0x00000000       0x18 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock
+                0x00000000       0x18 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .text.global_stdio_init.part.0
+                0x00000000       0x40 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_acquire
+                0x00000000        0xc C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_release
+                0x00000000        0xc C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .text.__sfp    0x00000000       0xa4 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .text.__sinit  0x00000000       0x30 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .text.__fp_lock_all
+                0x00000000       0x1c C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock_all
+                0x00000000       0x1c C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .data.__sglue  0x00000000        0xc C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .bss.__sf      0x00000000      0x138 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .bss.__stdio_exit_handler
+                0x00000000        0x4 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .debug_frame   0x00000000      0x144 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fwalk.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fwalk.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fwalk.o)
+ .text._fwalk_sglue
+                0x00000000       0x3a C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fwalk.o)
+ .debug_frame   0x00000000       0x34 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fwalk.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fwalk.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-stdio.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-stdio.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-stdio.o)
+ .text.__sread  0x00000000       0x22 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-stdio.o)
+ .text.__seofread
+                0x00000000        0x4 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-stdio.o)
+ .text.__swrite
+                0x00000000       0x38 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-stdio.o)
+ .text.__sseek  0x00000000       0x26 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-stdio.o)
+ .text.__sclose
+                0x00000000        0x8 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-stdio.o)
+ .debug_frame   0x00000000       0x88 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-stdio.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-stdio.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-memset.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-memset.o)
+ .text.memset   0x00000000       0x10 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-memset.o)
+ .debug_frame   0x00000000       0x20 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-memset.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-memset.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-closer.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-closer.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-closer.o)
+ .text._close_r
+                0x00000000       0x20 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-closer.o)
+ .debug_frame   0x00000000       0x2c C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-closer.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-closer.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-reent.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-reent.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0xbc C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-reent.o)
+ .bss.errno     0x00000000        0x4 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-reent.o)
+ .debug_frame   0x00000000       0x38 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-reent.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-reent.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-impure.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-impure.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-impure.o)
+ .data._impure_ptr
+                0x00000000        0x4 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-impure.o)
+ .data._impure_data
+                0x00000000       0x4c C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-impure.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-impure.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lseekr.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lseekr.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lseekr.o)
+ .text._lseek_r
+                0x00000000       0x24 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lseekr.o)
+ .debug_frame   0x00000000       0x2c C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lseekr.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lseekr.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-readr.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-readr.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-readr.o)
+ .text._read_r  0x00000000       0x24 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-readr.o)
+ .debug_frame   0x00000000       0x2c C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-readr.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-readr.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-writer.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-writer.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-writer.o)
+ .text._write_r
+                0x00000000       0x24 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-writer.o)
+ .debug_frame   0x00000000       0x2c C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-writer.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-writer.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-init.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-init.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-init.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init
+                0x00000000        0x2 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init_recursive
+                0x00000000        0x2 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close
+                0x00000000        0x2 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close_recursive
+                0x00000000        0x2 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire
+                0x00000000        0x2 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire_recursive
+                0x00000000        0x2 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire
+                0x00000000        0x4 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire_recursive
+                0x00000000        0x4 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release
+                0x00000000        0x2 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release_recursive
+                0x00000000        0x2 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___arc4random_mutex
+                0x00000000        0x1 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___dd_hash_mutex
+                0x00000000        0x1 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___tz_mutex
+                0x00000000        0x1 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___env_recursive_mutex
+                0x00000000        0x1 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___malloc_recursive_mutex
+                0x00000000        0x1 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___at_quick_exit_mutex
+                0x00000000        0x1 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___atexit_recursive_mutex
+                0x00000000        0x1 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___sfp_recursive_mutex
+                0x00000000        0x1 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .debug_frame   0x00000000       0xb0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-lock.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-freer.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-freer.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-freer.o)
+ .text._free_r  0x00000000       0x98 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-freer.o)
+ .debug_frame   0x00000000       0x38 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-freer.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-freer.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .text.sbrk_aligned
+                0x00000000       0x44 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .text._malloc_r
+                0x00000000       0xf8 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_sbrk_start
+                0x00000000        0x4 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_free_list
+                0x00000000        0x4 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .debug_frame   0x00000000       0x50 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mlock.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mlock.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mlock.o)
+ .text.__malloc_lock
+                0x00000000        0xc C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mlock.o)
+ .text.__malloc_unlock
+                0x00000000        0xc C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mlock.o)
+ .debug_frame   0x00000000       0x30 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-mlock.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fflush.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fflush.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fflush.o)
+ .text.__sflush_r
+                0x00000000       0xf8 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fflush.o)
+ .text._fflush_r
+                0x00000000       0x50 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fflush.o)
+ .text.fflush   0x00000000       0x28 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fflush.o)
+ .debug_frame   0x00000000       0x5c C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fflush.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-fflush.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+ .text._sbrk_r  0x00000000       0x20 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+ .debug_frame   0x00000000       0x2c C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x00000000       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtend.o
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtend.o
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtend.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtend.o
+ .eh_frame      0x00000000        0x4 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtend.o
+ .text          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtn.o
+ .data          0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtn.o
+ .bss           0x00000000        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00080000         xr
+RAM              0x20000000         0x00018000         xrw
+CCMRAM           0x10000000         0x00000000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crti.o
+LOAD C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+LOAD C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp/crt0.o
+LOAD CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+LOAD CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+LOAD CMakeFiles/stm32-sec6.dir/Gpio/Gpio.c.obj
+LOAD CMakeFiles/stm32-sec6.dir/Lcd/Lcd.c.obj
+LOAD CMakeFiles/stm32-sec6.dir/Lib/Utils.c.obj
+LOAD CMakeFiles/stm32-sec6.dir/Nvic/Nvic.c.obj
+LOAD CMakeFiles/stm32-sec6.dir/Pwm/Pwm.c.obj
+LOAD CMakeFiles/stm32-sec6.dir/Rcc/Rcc.c.obj
+LOAD CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+LOAD CMakeFiles/stm32-sec6.dir/Spi/Spi.c.obj
+LOAD CMakeFiles/stm32-sec6.dir/Tc72/Tc72.c.obj
+LOAD CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+LOAD CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+LOAD CMakeFiles/stm32-sec6.dir/src/main.c.obj
+LOAD CMakeFiles/stm32-sec6.dir/STM32-base-STM32Cube/CMSIS/STM32F4xx/src/system_STM32F4xx.c.obj
+LOAD CMakeFiles/stm32-sec6.dir/STM32-base/startup/STM32F4xx/STM32F401xE.s.obj
+START GROUP
+LOAD C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp\libgcc.a
+LOAD C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a
+LOAD C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a
+END GROUP
+START GROUP
+LOAD C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp\libgcc.a
+LOAD C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc_nano.a
+END GROUP
+LOAD C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtend.o
+LOAD C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtn.o
+                0x20018000                        __end_stack = (ORIGIN (RAM) + LENGTH (RAM))
+
+.isr_vector     0x08000000      0x194
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x194 CMakeFiles/stm32-sec6.dir/STM32-base/startup/STM32F4xx/STM32F401xE.s.obj
+                0x08000194                        . = ALIGN (0x4)
+
+.text           0x08000194      0x600
+                0x08000194                        . = ALIGN (0x4)
+                0x08000194                        __text_start = .
+ *(.text)
+ *(.text*)
+ .text.deregister_tm_clones
+                0x08000194       0x1c C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+ .text.register_tm_clones
+                0x080001b0       0x24 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+ .text.__do_global_dtors_aux
+                0x080001d4       0x28 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+ .text.frame_dummy
+                0x080001fc       0x24 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+ .text.ADC_IRQHandler
+                0x08000220       0xe0 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+                0x08000220                ADC_IRQHandler
+ .text.EXTI0_IRQHandler
+                0x08000300       0x2c CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+                0x08000300                EXTI0_IRQHandler
+ .text.EXTI1_IRQHandler
+                0x0800032c       0x2c CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+                0x0800032c                EXTI1_IRQHandler
+ .text.EXTI2_IRQHandler
+                0x08000358       0x2c CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+                0x08000358                EXTI2_IRQHandler
+ .text.EXTI3_IRQHandler
+                0x08000384       0x2c CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+                0x08000384                EXTI3_IRQHandler
+ .text.EXTI4_IRQHandler
+                0x080003b0       0x2c CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+                0x080003b0                EXTI4_IRQHandler
+ .text.EXTI9_5_IRQHandler
+                0x080003dc       0xd0 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+                0x080003dc                EXTI9_5_IRQHandler
+ .text.EXTI15_10_IRQHandler
+                0x080004ac       0xf4 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+                0x080004ac                EXTI15_10_IRQHandler
+ .text.RB_Enqueue
+                0x080005a0       0x50 CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+                0x080005a0                RB_Enqueue
+ .text.RB_IsFull
+                0x080005f0       0x24 CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+                0x080005f0                RB_IsFull
+ .text.Timer_HandleIrq
+                0x08000614       0x64 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .text.TIM2_IRQHandler
+                0x08000678        0xe CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+                0x08000678                TIM2_IRQHandler
+ .text.TIM3_IRQHandler
+                0x08000686        0xe CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+                0x08000686                TIM3_IRQHandler
+ .text.TIM4_IRQHandler
+                0x08000694        0xe CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+                0x08000694                TIM4_IRQHandler
+ .text.TIM5_IRQHandler
+                0x080006a2        0xe CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+                0x080006a2                TIM5_IRQHandler
+ .text.USART1_IRQHandler
+                0x080006b0       0x34 CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+                0x080006b0                USART1_IRQHandler
+ .text.main     0x080006e4        0x8 CMakeFiles/stm32-sec6.dir/src/main.c.obj
+                0x080006e4                main
+ .text.Reset_Handler
+                0x080006ec       0x44 CMakeFiles/stm32-sec6.dir/STM32-base/startup/STM32F4xx/STM32F401xE.s.obj
+                0x080006ec                Reset_Handler
+ .text.Default_Handler
+                0x08000730        0x2 CMakeFiles/stm32-sec6.dir/STM32-base/startup/STM32F4xx/STM32F401xE.s.obj
+                0x08000730                RTC_Alarm_IRQHandler
+                0x08000730                DebugMon_Handler
+                0x08000730                SPI4_IRQHandler
+                0x08000730                TIM1_CC_IRQHandler
+                0x08000730                DMA2_Stream5_IRQHandler
+                0x08000730                HardFault_Handler
+                0x08000730                DMA1_Stream5_IRQHandler
+                0x08000730                SysTick_Handler
+                0x08000730                PVD_IRQHandler
+                0x08000730                SDIO_IRQHandler
+                0x08000730                TAMP_STAMP_IRQHandler
+                0x08000730                PendSV_Handler
+                0x08000730                NMI_Handler
+                0x08000730                TIM1_UP_TIM10_IRQHandler
+                0x08000730                I2C3_ER_IRQHandler
+                0x08000730                I2C2_EV_IRQHandler
+                0x08000730                DMA1_Stream2_IRQHandler
+                0x08000730                FPU_IRQHandler
+                0x08000730                UsageFault_Handler
+                0x08000730                DMA2_Stream2_IRQHandler
+                0x08000730                SPI1_IRQHandler
+                0x08000730                TIM1_BRK_TIM9_IRQHandler
+                0x08000730                DMA2_Stream3_IRQHandler
+                0x08000730                USART6_IRQHandler
+                0x08000730                DMA2_Stream0_IRQHandler
+                0x08000730                I2C1_EV_IRQHandler
+                0x08000730                DMA1_Stream6_IRQHandler
+                0x08000730                DMA1_Stream1_IRQHandler
+                0x08000730                RCC_IRQHandler
+                0x08000730                Default_Handler
+                0x08000730                DMA1_Stream7_IRQHandler
+                0x08000730                DMA2_Stream7_IRQHandler
+                0x08000730                I2C3_EV_IRQHandler
+                0x08000730                RTC_WKUP_IRQHandler
+                0x08000730                SPI2_IRQHandler
+                0x08000730                MemManage_Handler
+                0x08000730                DMA1_Stream0_IRQHandler
+                0x08000730                SVC_Handler
+                0x08000730                WWDG_IRQHandler
+                0x08000730                OTG_FS_WKUP_IRQHandler
+                0x08000730                TIM1_TRG_COM_TIM11_IRQHandler
+                0x08000730                USART2_IRQHandler
+                0x08000730                I2C2_ER_IRQHandler
+                0x08000730                DMA2_Stream1_IRQHandler
+                0x08000730                FLASH_IRQHandler
+                0x08000730                DMA2_Stream4_IRQHandler
+                0x08000730                BusFault_Handler
+                0x08000730                OTG_FS_IRQHandler
+                0x08000730                SPI3_IRQHandler
+                0x08000730                DMA1_Stream4_IRQHandler
+                0x08000730                I2C1_ER_IRQHandler
+                0x08000730                DMA2_Stream6_IRQHandler
+                0x08000730                DMA1_Stream3_IRQHandler
+ *fill*         0x08000732        0x2 
+ .text.__libc_init_array
+                0x08000734       0x48 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-init.o)
+                0x08000734                __libc_init_array
+ *(.glue_7)
+ .glue_7        0x0800077c        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x0800077c        0x0 linker stubs
+ *(.eh_frame)
+ .eh_frame      0x0800077c        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+ *(.init)
+ .init          0x0800077c        0x4 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crti.o
+                0x0800077c                _init
+ .init          0x08000780        0x8 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtn.o
+ *(.fini)
+ .fini          0x08000788        0x4 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crti.o
+                0x08000788                _fini
+ .fini          0x0800078c        0x8 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtn.o
+                0x08000794                        . = ALIGN (0x4)
+                0x08000794                        __text_end = .
+
+.vfp11_veneer   0x08000794        0x0
+ .vfp11_veneer  0x08000794        0x0 linker stubs
+
+.v4_bx          0x08000794        0x0
+ .v4_bx         0x08000794        0x0 linker stubs
+
+.iplt           0x08000794        0x0
+ .iplt          0x08000794        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+
+.rel.dyn        0x08000794        0x0
+ .rel.iplt      0x08000794        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+
+.rodata         0x08000794        0x0
+                0x08000794                        . = ALIGN (0x4)
+                0x08000794                        __rodata_start = .
+ *(.rodata)
+ *(.rodata*)
+                0x08000794                        . = ALIGN (0x4)
+                0x08000794                        __rodata_end = .
+
+.ARM.extab
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+
+.ARM            0x08000794        0x0
+                0x08000794                        __exidx_start = .
+ *(.ARM.exidx*)
+                0x08000794                        __exidx_end = .
+
+.preinit_array  0x08000794        0x0
+                0x08000794                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array*)
+                0x08000794                        PROVIDE (__preinit_array_end = .)
+
+.init_array     0x08000794        0x4
+                0x08000794                        PROVIDE (__init_array_start = .)
+ *(.init_array*)
+ .init_array    0x08000794        0x4 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+                0x08000798                        PROVIDE (__init_array_end = .)
+
+.fini_array     0x08000798        0x4
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(.fini_array*)
+ .fini_array    0x08000798        0x4 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+                [!provide]                        PROVIDE (__fini_array_end = .)
+                0x0800079c                        __data_flash_start = LOADADDR (.data)
+
+.data           0x20000000       0x10 load address 0x0800079c
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        __data_start = .
+ *(.data)
+ *(.data*)
+ .data.Timer_BaseAddresses
+                0x20000000       0x10 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+                0x20000010                        . = ALIGN (0x4)
+                0x20000010                        __data_end = .
+
+.tm_clone_table
+                0x20000010        0x0 load address 0x080007ac
+ .tm_clone_table
+                0x20000010        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+ .tm_clone_table
+                0x20000010        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtend.o
+
+.igot.plt       0x20000010        0x0 load address 0x080007ac
+ .igot.plt      0x20000010        0x0 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+
+.bss            0x20000010      0x18c load address 0x080007ac
+                0x20000010                        . = ALIGN (0x4)
+                0x20000010                        __bss_start = .
+                0x20000010                        __bss_start__ = __bss_start
+ *(.bss)
+ *(.bss*)
+ .bss.completed.1
+                0x20000010        0x1 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+ *fill*         0x20000011        0x3 
+ .bss.object.0  0x20000014       0x18 C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+ .bss.Adc_CurrentAsyncState
+                0x2000002c        0x1 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ *fill*         0x2000002d        0x3 
+ .bss.Adc_AsyncBuf
+                0x20000030        0x4 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .bss.Adc_AsyncTotal
+                0x20000034        0x1 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .bss.Adc_AsyncIndex
+                0x20000035        0x1 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ *fill*         0x20000036        0x2 
+ .bss.Adc_AsyncCallback
+                0x20000038        0x4 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .bss.Adc_SingleCallback
+                0x2000003c        0x4 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .bss.ExtiCallbacks
+                0x20000040       0x40 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+                0x20000040                ExtiCallbacks
+ .bss.Timer_Callbacks
+                0x20000080       0x10 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .bss.usart1_rx_ring
+                0x20000090      0x10c CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ *(COMMON)
+                0x2000019c                        . = ALIGN (0x4)
+                0x2000019c                        __bss_end = .
+                0x2000019c                        __bss_end__ = __bss_end
+                0x080007ac                        __cmmdata_flash_start = LOADADDR (.ccmram)
+
+.ccmram         0x10000000        0x0 load address 0x080007ac
+                0x10000000                        . = ALIGN (0x4)
+                0x10000000                        __ccmdata_start = .
+ *(.ccmram)
+ *(.ccmram*)
+                0x10000000                        . = ALIGN (0x4)
+                0x10000000                        __ccmdata_end = .
+
+._user_heap_stack
+                0x2000019c      0x600
+                0x2000019c                        . = ALIGN (0x4)
+                [!provide]                        PROVIDE (end = .)
+                [!provide]                        PROVIDE (_end = .)
+                0x2000039c                        . = (. + 0x200)
+ *fill*         0x2000019c      0x200 
+                0x2000079c                        . = (. + 0x400)
+ *fill*         0x2000039c      0x400 
+                0x2000079c                        . = ALIGN (0x4)
+
+/DISCARD/
+ libc.a(*)
+ libm.a(*)
+ libgcc.a(*)
+
+.ARM.attributes
+                0x00000000       0x2a
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x1e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crti.o
+ .ARM.attributes
+                0x0000001e       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtbegin.o
+ .ARM.attributes
+                0x0000004c       0x2e CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .ARM.attributes
+                0x0000007a       0x2e CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+ .ARM.attributes
+                0x000000a8       0x2e CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .ARM.attributes
+                0x000000d6       0x2e CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .ARM.attributes
+                0x00000104       0x2e CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .ARM.attributes
+                0x00000132       0x2e CMakeFiles/stm32-sec6.dir/src/main.c.obj
+ .ARM.attributes
+                0x00000160       0x1c CMakeFiles/stm32-sec6.dir/STM32-base/startup/STM32F4xx/STM32F401xE.s.obj
+ .ARM.attributes
+                0x0000017c       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-init.o)
+ .ARM.attributes
+                0x000001aa       0x2e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtend.o
+ .ARM.attributes
+                0x000001d8       0x1e C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp/crtn.o
+OUTPUT(stm32-sec6.elf elf32-littlearm)
+LOAD linker stubs
+LOAD C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libc.a
+LOAD C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libm.a
+LOAD C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m/nofp\libgcc.a
+
+.debug_info     0x00000000     0x15c7
+ .debug_info    0x00000000      0x523 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .debug_info    0x00000523      0x3cc CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+ .debug_info    0x000008ef      0x29f CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .debug_info    0x00000b8e      0x580 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .debug_info    0x0000110e      0x43d CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .debug_info    0x0000154b       0x4c CMakeFiles/stm32-sec6.dir/src/main.c.obj
+ .debug_info    0x00001597       0x30 CMakeFiles/stm32-sec6.dir/STM32-base/startup/STM32F4xx/STM32F401xE.s.obj
+
+.debug_abbrev   0x00000000      0x75f
+ .debug_abbrev  0x00000000      0x199 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .debug_abbrev  0x00000199      0x10f CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+ .debug_abbrev  0x000002a8      0x10d CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .debug_abbrev  0x000003b5      0x173 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .debug_abbrev  0x00000528      0x1dd CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .debug_abbrev  0x00000705       0x3d CMakeFiles/stm32-sec6.dir/src/main.c.obj
+ .debug_abbrev  0x00000742       0x1d CMakeFiles/stm32-sec6.dir/STM32-base/startup/STM32F4xx/STM32F401xE.s.obj
+
+.debug_loc      0x00000000      0xe68
+ .debug_loc     0x00000000      0x3cc CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .debug_loc     0x000003cc      0x248 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+ .debug_loc     0x00000614      0x2c8 CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .debug_loc     0x000008dc      0x354 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .debug_loc     0x00000c30      0x20c CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .debug_loc     0x00000e3c       0x2c CMakeFiles/stm32-sec6.dir/src/main.c.obj
+
+.debug_aranges  0x00000000      0x248
+ .debug_aranges
+                0x00000000       0x78 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .debug_aranges
+                0x00000078       0x68 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+ .debug_aranges
+                0x000000e0       0x58 CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .debug_aranges
+                0x00000138       0x78 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .debug_aranges
+                0x000001b0       0x50 CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .debug_aranges
+                0x00000200       0x20 CMakeFiles/stm32-sec6.dir/src/main.c.obj
+ .debug_aranges
+                0x00000220       0x28 CMakeFiles/stm32-sec6.dir/STM32-base/startup/STM32F4xx/STM32F401xE.s.obj
+
+.debug_ranges   0x00000000      0x1e0
+ .debug_ranges  0x00000000       0x68 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .debug_ranges  0x00000068       0x58 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+ .debug_ranges  0x000000c0       0x48 CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .debug_ranges  0x00000108       0x68 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .debug_ranges  0x00000170       0x40 CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .debug_ranges  0x000001b0       0x10 CMakeFiles/stm32-sec6.dir/src/main.c.obj
+ .debug_ranges  0x000001c0       0x20 CMakeFiles/stm32-sec6.dir/STM32-base/startup/STM32F4xx/STM32F401xE.s.obj
+
+.debug_line     0x00000000     0x15c0
+ .debug_line    0x00000000      0x4c0 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .debug_line    0x000004c0      0x445 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+ .debug_line    0x00000905      0x255 CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .debug_line    0x00000b5a      0x3bc CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .debug_line    0x00000f16      0x50e CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .debug_line    0x00001424       0xad CMakeFiles/stm32-sec6.dir/src/main.c.obj
+ .debug_line    0x000014d1       0xef CMakeFiles/stm32-sec6.dir/STM32-base/startup/STM32F4xx/STM32F401xE.s.obj
+
+.debug_str      0x00000000      0xc3d
+ .debug_str     0x00000000      0xc3d CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+                                0x4fc (size before relaxing)
+ .debug_str     0x00000c3d        0x0 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+                                0x3d2 (size before relaxing)
+ .debug_str     0x00000c3d        0x0 CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+                                0x2ec (size before relaxing)
+ .debug_str     0x00000c3d        0x0 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+                                0x40d (size before relaxing)
+ .debug_str     0x00000c3d        0x0 CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+                                0x3ac (size before relaxing)
+ .debug_str     0x00000c3d        0x0 CMakeFiles/stm32-sec6.dir/src/main.c.obj
+                                0x1b7 (size before relaxing)
+ .debug_str     0x00000c3d        0x0 CMakeFiles/stm32-sec6.dir/STM32-base/startup/STM32F4xx/STM32F401xE.s.obj
+                                0x126 (size before relaxing)
+
+.comment        0x00000000       0x45
+ .comment       0x00000000       0x45 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 CMakeFiles/stm32-sec6.dir/src/main.c.obj
+                                 0x46 (size before relaxing)
+
+.debug_frame    0x00000000      0x760
+ .debug_frame   0x00000000      0x1c4 CMakeFiles/stm32-sec6.dir/Adc/Adc.c.obj
+ .debug_frame   0x000001c4      0x14c CMakeFiles/stm32-sec6.dir/Exti/Exti.c.obj
+ .debug_frame   0x00000310      0x148 CMakeFiles/stm32-sec6.dir/RingBuffer/RingBuffer.c.obj
+ .debug_frame   0x00000458      0x1b0 CMakeFiles/stm32-sec6.dir/Timer/Timer.c.obj
+ .debug_frame   0x00000608      0x104 CMakeFiles/stm32-sec6.dir/Usart/Usart.c.obj
+ .debug_frame   0x0000070c       0x28 CMakeFiles/stm32-sec6.dir/src/main.c.obj
+ .debug_frame   0x00000734       0x2c C:/Users/modyw/OneDrive/Desktop/ARM/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m/nofp\libg_nano.a(libc_a-init.o)

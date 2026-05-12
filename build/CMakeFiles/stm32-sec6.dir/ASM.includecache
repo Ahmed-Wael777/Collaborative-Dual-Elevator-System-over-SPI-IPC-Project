@@ -1,0 +1,10 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+E:/Embedded/finalproject-collaborative-dual-elevator-system-over-spi-ipc-sbe27_embedded_project_spring26_team19/STM32-base/startup/STM32F4xx/STM32F401xE.s
+

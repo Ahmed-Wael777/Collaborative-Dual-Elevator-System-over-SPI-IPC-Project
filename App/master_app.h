@@ -56,7 +56,9 @@ typedef struct {
 
 /* ═══════════════════════ SPI Communication ═══════════════════════ */
 
-#define SPI_COMM_TIMEOUT_MS   200U   /* 4 missed 50ms cycles = fault */
+#define SPI_TICK_MS           20U    /* 50 Hz sync */
+#define TELEMETRY_TICK_MS     100U   /* 10 Hz display */
+#define SPI_COMM_TIMEOUT_MS   100U   /* 5 missed 20ms cycles = fault */
 
 /* ═══════════════════════ Public API ═════════════════════════════ */
 

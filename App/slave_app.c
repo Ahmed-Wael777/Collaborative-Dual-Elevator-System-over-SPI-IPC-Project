@@ -208,15 +208,6 @@ static void SendTelemetry(void)
     Common_AppendU8 (g_uartBuf, &p, g_elevB.current_floor);
     Common_AppendStr(g_uartBuf, &p, " Dir=");
     Common_AppendStr(g_uartBuf, &p, Common_DirName(g_elevB.direction));
-    Common_AppendStr(g_uartBuf, &p, " Q=0x");
-    {
-        static const char hex[] = "0123456789ABCDEF";
-        uint16 q = g_elevB.pending_queue;
-        g_uartBuf[p++] = hex[(q >> 12) & 0xFU];
-        g_uartBuf[p++] = hex[(q >>  8) & 0xFU];
-        g_uartBuf[p++] = hex[(q >>  4) & 0xFU];
-        g_uartBuf[p++] = hex[ q        & 0xFU];
-    }
     if (g_commFault) Common_AppendStr(g_uartBuf, &p, " [COMM_FAULT/INDEP]");
     Common_AppendStr(g_uartBuf, &p, "\r\n");
     g_uartBuf[p] = '\0';
@@ -362,8 +353,8 @@ void Slave_App_Init(void)
     Exti_Enable(EXTI_LINE_14);
 
     /* Periodic timers — all non-blocking (async with callback) */
-    Timer_DelayMsAsync(TIMER2, 4U,   Cb_PwmRamp);   /* PWM ramp every 4 ms   */
-    Timer_DelayMsAsync(TIMER5, 500U, Cb_UartTick);  /* Telemetry every 500 ms */
+    Timer_DelayMsAsync(TIMER2, 4U,                Cb_PwmRamp);   /* PWM ramp every 4 ms   */
+    Timer_DelayMsAsync(TIMER5, TELEMETRY_TICK_MS, Cb_UartTick);  /* Telemetry every 100 ms */
 
     Usart1_TransmitString("[S] BOOT: init DONE\r\n");
 }

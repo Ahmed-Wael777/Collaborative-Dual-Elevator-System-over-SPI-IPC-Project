@@ -14,6 +14,8 @@
 #include "elevator_fsm.h"
 #include "ipc_packet.h"
 
+#define TELEMETRY_TICK_MS     100U   /* 10 Hz display */
+
 /**
  * @brief  Slave application initialisation.
  */

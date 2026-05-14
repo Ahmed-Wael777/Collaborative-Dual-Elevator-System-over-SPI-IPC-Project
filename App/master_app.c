@@ -507,9 +507,9 @@ void Master_App_Init(void)
     Exti_Enable(EXTI_LINE_14);
 
     /* ── Periodic timers (all non-blocking async) ── */
-    Timer_DelayMsAsync(TIMER2, 50U,  Cb_SpiTick);   /* SPI exchange every 50 ms  */
-    Timer_DelayMsAsync(TIMER4, 4U,   Cb_PwmRamp);   /* PWM ramp step every 4 ms  */
-    Timer_DelayMsAsync(TIMER5, 500U, Cb_UartTick);  /* Telemetry every 500 ms    */
+    Timer_DelayMsAsync(TIMER2, SPI_TICK_MS,       Cb_SpiTick);
+    Timer_DelayMsAsync(TIMER4, 4U,                Cb_PwmRamp);
+    Timer_DelayMsAsync(TIMER5, TELEMETRY_TICK_MS, Cb_UartTick);
 
     UA_Str("[M] BOOT: init DONE\r\n");
 }

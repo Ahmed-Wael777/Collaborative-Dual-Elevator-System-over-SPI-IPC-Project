@@ -54,26 +54,8 @@
  */
 
 #include "slave_app.h"
-#include "elevator_fsm.h"
-#include "ipc_packet.h"
-#include "Gpio.h"
-#include "Exti.h"
-#include "Spi.h"
-#include "stm32f401xe.h"
-#include "Usart.h"
-#include "Pwm.h"
-#include "Timer.h"
-#include "Nvic.h"
-#include "Rcc.h"
+#include "common_app.h"
 
-/* ═══════════════ Critical Section ════════════════════════════════ */
-static inline void Enter_Critical(void) { __asm volatile ("cpsid i" ::: "memory"); }
-static inline void Exit_Critical(void)  { __asm volatile ("cpsie i" ::: "memory"); }
-
-/* ═══════════════ Hall call bit mask ══════════════════════════════ */
-#define HALL_BITS_MASK  ( (1U << IPC_Q_HALL_U1) | (1U << IPC_Q_HALL_D2) \
-                        | (1U << IPC_Q_HALL_U2) | (1U << IPC_Q_HALL_D3) \
-                        | (1U << IPC_Q_HALL_U3) | (1U << IPC_Q_HALL_D4) )
 
 /* ═══════════════ Module State ════════════════════════════════════ */
 
@@ -95,31 +77,10 @@ static volatile uint8      g_spiBusy;
 /* UART buffer */
 static char g_uartBuf[160];
 
-/* ═══════════════ Forward declarations ════════════════════════════ */
-static void Spi_SlaveExchange(void);
 static void SendTelemetry(void);
 
 /* ═══════════════ EXTI Callbacks ══════════════════════════════════ */
 /* RULE: ISR callbacks ONLY set volatile flags. No logic, no loops. */
-
-static void Cb_CabinF1(void) { g_flagsB.cabin_request[0] = 1U; }
-static void Cb_CabinF2(void) { g_flagsB.cabin_request[1] = 1U; }
-static void Cb_CabinF3(void) { g_flagsB.cabin_request[2] = 1U; }
-static void Cb_CabinF4(void) { g_flagsB.cabin_request[3] = 1U; }
-
-static void Cb_Emergency(void)
-{
-    if (g_elevB.state == FSM_EMERGENCY) {
-        g_flagsB.emergency_release = 1U;
-    } else {
-        g_flagsB.emergency_stop = 1U;
-    }
-}
-
-static void Cb_FloorS1(void) { g_flagsB.floor_arrived[0] = 1U; }
-static void Cb_FloorS2(void) { g_flagsB.floor_arrived[1] = 1U; }
-static void Cb_FloorS3(void) { g_flagsB.floor_arrived[2] = 1U; }
-static void Cb_FloorS4(void) { g_flagsB.floor_arrived[3] = 1U; }
 
 /*
  * [FIX-1] Cb_CsEdge — ONLY sets the spi_rx_ready flag.
@@ -191,9 +152,9 @@ static void Spi_ProcessSlaveResult(void)
     IpcPacket_t localRx;
     g_spiBusy = 0U;
 
-    Enter_Critical();
+    Common_EnterCritical();
     localRx = g_spiRxPkt;
-    Exit_Critical();
+    Common_ExitCritical();
 
     /* ── Validate and process received packet ── */
     if (Ipc_Validate(&localRx)) {
@@ -204,9 +165,9 @@ static void Spi_ProcessSlaveResult(void)
         if (localRx.flags & IPC_FLAG_DISPATCH_CMD) {
             uint16 assigned = Ipc_GetQueue(&localRx);
             uint16 newBits  = (assigned & HALL_BITS_MASK);
-            Enter_Critical();
+            Common_EnterCritical();
             g_elevB.pending_queue |= newBits;
-            Exit_Critical();
+            Common_ExitCritical();
         }
 
         /*
@@ -215,9 +176,9 @@ static void Spi_ProcessSlaveResult(void)
          * Slave responds by clearing hall bits and running cabin-only.
          */
         if (localRx.flags & IPC_FLAG_COMM_FAULT) {
-            Enter_Critical();
+            Common_EnterCritical();
             g_elevB.pending_queue &= ~HALL_BITS_MASK;
-            Exit_Critical();
+            Common_ExitCritical();
             g_commFault = 1U;
         }
 
@@ -226,9 +187,9 @@ static void Spi_ProcessSlaveResult(void)
         g_spiMissCount++;
         if (g_spiMissCount >= 8U) {
             g_commFault = 1U;
-            Enter_Critical();
+            Common_EnterCritical();
             g_elevB.pending_queue &= ~HALL_BITS_MASK;
-            Exit_Critical();
+            Common_ExitCritical();
         }
     }
 }
@@ -237,62 +198,17 @@ static void Spi_ProcessSlaveResult(void)
  *  UART Telemetry
  * ═════════════════════════════════════════════════════════════════ */
 
-static const char *StateName(FsmState_t s)
-{
-    switch (s) {
-        case FSM_IDLE:        return "IDLE";
-        case FSM_MOVING_UP:   return "UP  ";
-        case FSM_MOVING_DOWN: return "DOWN";
-        case FSM_DOORS_OPEN:  return "DOOR";
-        case FSM_EMERGENCY:   return "EMRG";
-        default:              return "?   ";
-    }
-}
-
-static const char *DirName(Direction_t d)
-{
-    switch (d) {
-        case DIR_UP:   return "UP";
-        case DIR_DOWN: return "DN";
-        default:       return "--";
-    }
-}
-
-static void U8ToStr(uint8 val, char *buf)
-{
-    uint8 h = val / 100U;
-    uint8 t = (val / 10U) % 10U;
-    uint8 o = val % 10U;
-    uint8 i = 0U;
-    if (h)      buf[i++] = '0' + h;
-    if (h || t) buf[i++] = '0' + t;
-    buf[i++] = '0' + o;
-    buf[i]   = '\0';
-}
-
-static void AppendStr(char *dst, uint32 *pos, const char *src)
-{
-    while (*src) { dst[(*pos)++] = *src++; }
-}
-
-static void AppendU8(char *dst, uint32 *pos, uint8 val)
-{
-    char tmp[4];
-    U8ToStr(val, tmp);
-    AppendStr(dst, pos, tmp);
-}
-
 static void SendTelemetry(void)
 {
     uint32 p = 0U;
 
-    AppendStr(g_uartBuf, &p, "[S] St=");
-    AppendStr(g_uartBuf, &p, StateName(g_elevB.state));
-    AppendStr(g_uartBuf, &p, " F=");
-    AppendU8 (g_uartBuf, &p, g_elevB.current_floor);
-    AppendStr(g_uartBuf, &p, " Dir=");
-    AppendStr(g_uartBuf, &p, DirName(g_elevB.direction));
-    AppendStr(g_uartBuf, &p, " Q=0x");
+    Common_AppendStr(g_uartBuf, &p, "[S] St=");
+    Common_AppendStr(g_uartBuf, &p, Common_StateName(g_elevB.state));
+    Common_AppendStr(g_uartBuf, &p, " F=");
+    Common_AppendU8 (g_uartBuf, &p, g_elevB.current_floor);
+    Common_AppendStr(g_uartBuf, &p, " Dir=");
+    Common_AppendStr(g_uartBuf, &p, Common_DirName(g_elevB.direction));
+    Common_AppendStr(g_uartBuf, &p, " Q=0x");
     {
         static const char hex[] = "0123456789ABCDEF";
         uint16 q = g_elevB.pending_queue;
@@ -301,8 +217,8 @@ static void SendTelemetry(void)
         g_uartBuf[p++] = hex[(q >>  4) & 0xFU];
         g_uartBuf[p++] = hex[ q        & 0xFU];
     }
-    if (g_commFault) AppendStr(g_uartBuf, &p, " [COMM_FAULT/INDEP]");
-    AppendStr(g_uartBuf, &p, "\r\n");
+    if (g_commFault) Common_AppendStr(g_uartBuf, &p, " [COMM_FAULT/INDEP]");
+    Common_AppendStr(g_uartBuf, &p, "\r\n");
     g_uartBuf[p] = '\0';
     Usart1_TransmitString(g_uartBuf);
 }
@@ -329,6 +245,7 @@ void Slave_App_Init(void)
     /* ── FSM init ── */
     Fsm_Init(&g_elevB, &g_flagsB);
     Fsm_SetDoorTimerStarter(StartDoorTimer);
+    Common_App_Link(&g_elevB, &g_flagsB);
     g_commFault    = 0U;
     g_spiMissCount = 0U;
     g_spiBusy      = 0U;
@@ -419,10 +336,10 @@ void Slave_App_Init(void)
      * ═══════════════════════════════════════════════════════════ */
 
     /* Cabin buttons PA0-PA3 */
-    Exti_Init(EXTI_LINE_0, EXTI_PORT_A, EXTI_EDGE_FALLING, Cb_CabinF1);
-    Exti_Init(EXTI_LINE_1, EXTI_PORT_A, EXTI_EDGE_FALLING, Cb_CabinF2);
-    Exti_Init(EXTI_LINE_2, EXTI_PORT_A, EXTI_EDGE_FALLING, Cb_CabinF3);
-    Exti_Init(EXTI_LINE_3, EXTI_PORT_A, EXTI_EDGE_FALLING, Cb_CabinF4);
+    Exti_Init(EXTI_LINE_0, EXTI_PORT_A, EXTI_EDGE_FALLING, Common_Cb_CabinF1);
+    Exti_Init(EXTI_LINE_1, EXTI_PORT_A, EXTI_EDGE_FALLING, Common_Cb_CabinF2);
+    Exti_Init(EXTI_LINE_2, EXTI_PORT_A, EXTI_EDGE_FALLING, Common_Cb_CabinF3);
+    Exti_Init(EXTI_LINE_3, EXTI_PORT_A, EXTI_EDGE_FALLING, Common_Cb_CabinF4);
     Exti_Enable(EXTI_LINE_0);
     Exti_Enable(EXTI_LINE_1);
     Exti_Enable(EXTI_LINE_2);
@@ -433,11 +350,11 @@ void Slave_App_Init(void)
     Exti_Enable(EXTI_LINE_4);
 
     /* Emergency PE10 + floor sensors PE11-PE14 */
-    Exti_Init(EXTI_LINE_10, EXTI_PORT_E, EXTI_EDGE_FALLING, Cb_Emergency);
-    Exti_Init(EXTI_LINE_11, EXTI_PORT_E, EXTI_EDGE_FALLING, Cb_FloorS1);
-    Exti_Init(EXTI_LINE_12, EXTI_PORT_E, EXTI_EDGE_FALLING, Cb_FloorS2);
-    Exti_Init(EXTI_LINE_13, EXTI_PORT_E, EXTI_EDGE_FALLING, Cb_FloorS3);
-    Exti_Init(EXTI_LINE_14, EXTI_PORT_E, EXTI_EDGE_FALLING, Cb_FloorS4);
+    Exti_Init(EXTI_LINE_10, EXTI_PORT_E, EXTI_EDGE_FALLING, Common_Cb_Emergency);
+    Exti_Init(EXTI_LINE_11, EXTI_PORT_E, EXTI_EDGE_FALLING, Common_Cb_FloorS1);
+    Exti_Init(EXTI_LINE_12, EXTI_PORT_E, EXTI_EDGE_FALLING, Common_Cb_FloorS2);
+    Exti_Init(EXTI_LINE_13, EXTI_PORT_E, EXTI_EDGE_FALLING, Common_Cb_FloorS3);
+    Exti_Init(EXTI_LINE_14, EXTI_PORT_E, EXTI_EDGE_FALLING, Common_Cb_FloorS4);
     Exti_Enable(EXTI_LINE_10);
     Exti_Enable(EXTI_LINE_11);
     Exti_Enable(EXTI_LINE_12);
@@ -488,9 +405,9 @@ void Slave_App_Run(void)
         IpcPacket_t tmp;
         Fsm_PackIpc(&g_elevB, &tmp);
 
-        Enter_Critical();
+        Common_EnterCritical();
         g_spiTxPkt = tmp;
-        Exit_Critical();
+        Common_ExitCritical();
 
         if (Gpio_ReadPin(GPIO_A, 4U) == HIGH) {
             /* Flush RXNE while bus is idle */

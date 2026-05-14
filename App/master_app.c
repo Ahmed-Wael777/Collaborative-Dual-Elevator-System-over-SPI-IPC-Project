@@ -25,21 +25,7 @@
  */
 
 #include "master_app.h"
-#include "elevator_fsm.h"
-#include "ipc_packet.h"
-#include "Gpio.h"
-#include "Exti.h"
-#include "Spi.h"
-#include "stm32f401xe.h"
-#include "Usart.h"
-#include "Pwm.h"
-#include "Timer.h"
-#include "Nvic.h"
-#include "Rcc.h"
-
-/* ═══════════════ Critical Section (CMSIS intrinsics) ═════════════ */
-static inline void Enter_Critical(void) { __asm volatile ("cpsid i" ::: "memory"); }
-static inline void Exit_Critical(void)  { __asm volatile ("cpsie i" ::: "memory"); }
+#include "common_app.h"
 
 /* ═══════════════ Module-Level State ══════════════════════════════ */
 static ElevatorState_t   g_elevA;
@@ -97,33 +83,12 @@ static void UA_I32(sint32 v)
 
 /* ═══════════════ EXTI Callbacks ══════════════════════════════════ */
 
-static void Cb_CabinF1(void) { g_flagsA.cabin_request[0] = 1U; }
-static void Cb_CabinF2(void) { g_flagsA.cabin_request[1] = 1U; }
-static void Cb_CabinF3(void) { g_flagsA.cabin_request[2] = 1U; }
-static void Cb_CabinF4(void) { g_flagsA.cabin_request[3] = 1U; }
-
-static void Cb_Emergency(void)
-{
-    if (g_elevA.state == FSM_EMERGENCY) {
-        g_flagsA.emergency_release = 1U;
-    } else {
-        g_flagsA.emergency_stop = 1U;
-    }
-}
-
 static void Cb_HallU1(void) { g_hallFlags.hall_U1 = 1U; }
 static void Cb_HallD2(void) { g_hallFlags.hall_D2 = 1U; }
 static void Cb_HallU2(void) { g_hallFlags.hall_U2 = 1U; }
 static void Cb_HallD3(void) { g_hallFlags.hall_D3 = 1U; }
 static void Cb_HallU3(void) { g_hallFlags.hall_U3 = 1U; }
 static void Cb_HallD4(void) { g_hallFlags.hall_D4 = 1U; }
-
-static void Cb_FloorS1(void) { g_flagsA.floor_arrived[0] = 1U; }
-static void Cb_FloorS2(void) { g_flagsA.floor_arrived[1] = 1U; }
-static void Cb_FloorS3(void) { g_flagsA.floor_arrived[2] = 1U; }
-static void Cb_FloorS4(void) { g_flagsA.floor_arrived[3] = 1U; }
-
-
 
 static void Cb_SpiTick(void)
 {
@@ -146,11 +111,11 @@ static void Cb_PwmRamp(void)
 /* Master-only door timer: uses the 50ms SPI tick instead of TIMER4 to avoid conflict */
 static void StartDoorTimer(uint16 duration_ms)
 {
-    Enter_Critical();
+    Common_EnterCritical();
     /* duration_ms / 50ms = number of ticks */
     g_doorTicks = (duration_ms / 50U);
     if (g_doorTicks == 0U && duration_ms > 0U) g_doorTicks = 1U;
-    Exit_Critical();
+    Common_ExitCritical();
 }
 
 /* ═══════════════ Dispatch Algorithm ═════════════════════════════ */
@@ -243,12 +208,6 @@ DispatchResult_t Dispatch_Assign(HallCall_t call,
     return res;
 }
 
-/* ═══════════════ SPI Exchange (Master drives clock) ═════════════ */
-
-#define HALL_BITS_MASK  ( (1U << IPC_Q_HALL_U1) | (1U << IPC_Q_HALL_D2) \
-                        | (1U << IPC_Q_HALL_U2) | (1U << IPC_Q_HALL_D3) \
-                        | (1U << IPC_Q_HALL_U3) | (1U << IPC_Q_HALL_D4) )
-
 #define SPI_MISS_THRESHOLD   8U
 
 /*
@@ -279,10 +238,10 @@ static void Spi_StartExchangeCycle(void)
 
     Ipc_BuildChecksum(&localTx);
 
-    Enter_Critical();
+    Common_EnterCritical();
     g_spiTxPkt = localTx;
     g_spiBusy  = 1U;
-    Exit_Critical();
+    Common_ExitCritical();
 
     /* ── Trigger interrupt-driven exchange ── */
     Spi1_StartExchange((uint8 *)&g_spiTxPkt, (uint8 *)&g_spiRxPkt);
@@ -299,9 +258,9 @@ static void Spi_ProcessExchangeResult(void)
 
     g_spiBusy = 0U;
 
-    Enter_Critical();
+    Common_EnterCritical();
     localRx = g_spiRxPkt;
-    Exit_Critical();
+    Common_ExitCritical();
 
     /* ── Validate and update shadow state ── */
     if (Ipc_Validate(&localRx)) {
@@ -375,9 +334,9 @@ static void ProcessHallCalls(void)
             if (res.assigned_to == ELEV_A) {
                 Fsm_AddRequest(&g_elevA, call.queue_bit);
             } else {
-                Enter_Critical();
+                Common_EnterCritical();
                 g_slaveHallAssign |= (1U << call.queue_bit);
-                Exit_Critical();
+                Common_ExitCritical();
             }
         }
     }
@@ -385,76 +344,31 @@ static void ProcessHallCalls(void)
 
 /* ═══════════════ UART Telemetry ═════════════════════════════════ */
 
-static const char *StateName(FsmState_t s)
-{
-    switch (s) {
-        case FSM_IDLE:        return "IDLE";
-        case FSM_MOVING_UP:   return "UP  ";
-        case FSM_MOVING_DOWN: return "DOWN";
-        case FSM_DOORS_OPEN:  return "DOOR";
-        case FSM_EMERGENCY:   return "EMRG";
-        default:              return "?   ";
-    }
-}
-
-static const char *DirName(Direction_t d)
-{
-    switch (d) {
-        case DIR_UP:   return "UP";
-        case DIR_DOWN: return "DN";
-        default:       return "--";
-    }
-}
-
-static void U8ToStr(uint8 val, char *buf)
-{
-    uint8 h = val / 100U;
-    uint8 t = (val / 10U) % 10U;
-    uint8 o = val % 10U;
-    uint8 i = 0U;
-    if (h)      buf[i++] = '0' + h;
-    if (h || t) buf[i++] = '0' + t;
-    buf[i++] = '0' + o;
-    buf[i]   = '\0';
-}
-
-static void AppendStr(char *dst, uint32 *pos, const char *src)
-{
-    while (*src) { dst[(*pos)++] = *src++; }
-}
-
-static void AppendU8(char *dst, uint32 *pos, uint8 val)
-{
-    char tmp[4];
-    U8ToStr(val, tmp);
-    AppendStr(dst, pos, tmp);
-}
-
 static void SendTelemetry(void)
 {
     uint32 p = 0U;
 
-    AppendStr(g_uartBuf, &p, "[M] St=");
-    AppendStr(g_uartBuf, &p, StateName(g_elevA.state));
-    AppendStr(g_uartBuf, &p, " F=");
-    AppendU8 (g_uartBuf, &p, g_elevA.current_floor);
-    AppendStr(g_uartBuf, &p, " Dir=");
-    AppendStr(g_uartBuf, &p, DirName(g_elevA.direction));
-    AppendStr(g_uartBuf, &p, " | [S] St=");
-    AppendStr(g_uartBuf, &p, StateName(g_elevB_shadow.state));
-    AppendStr(g_uartBuf, &p, " F=");
-    AppendU8 (g_uartBuf, &p, g_elevB_shadow.current_floor);
-    AppendStr(g_uartBuf, &p, " Dir=");
-    AppendStr(g_uartBuf, &p, DirName(g_elevB_shadow.direction));
+    Common_AppendStr(g_uartBuf, &p, "[M] St=");
+    Common_AppendStr(g_uartBuf, &p, Common_StateName(g_elevA.state));
+    Common_AppendStr(g_uartBuf, &p, " F=");
+    Common_AppendU8 (g_uartBuf, &p, g_elevA.current_floor);
+    Common_AppendStr(g_uartBuf, &p, " Dir=");
+    Common_AppendStr(g_uartBuf, &p, Common_DirName(g_elevA.direction));
+    Common_AppendStr(g_uartBuf, &p, " | [S] St=");
+    Common_AppendStr(g_uartBuf, &p, Common_StateName(g_elevB_shadow.state));
+    Common_AppendStr(g_uartBuf, &p, " F=");
+    Common_AppendU8 (g_uartBuf, &p, g_elevB_shadow.current_floor);
+    Common_AppendStr(g_uartBuf, &p, " Dir=");
+    Common_AppendStr(g_uartBuf, &p, Common_DirName(g_elevB_shadow.direction));
 
     if (!g_elevB_shadow_valid) {
-        AppendStr(g_uartBuf, &p, " [STALE]");
+        Common_AppendStr(g_uartBuf, &p, " [STALE]");
     }
     if (g_commFault) {
-        AppendStr(g_uartBuf, &p, " [COMM_FAULT]");
+        Common_AppendStr(g_uartBuf, &p, " [COMM_FAULT]");
     }
 
-    AppendStr(g_uartBuf, &p, "\r\n");
+    Common_AppendStr(g_uartBuf, &p, "\r\n");
     g_uartBuf[p] = '\0';
     Usart1_TransmitString(g_uartBuf);
 }
@@ -484,6 +398,7 @@ void Master_App_Init(void)
     /* ── FSM init ── */
     Fsm_Init(&g_elevA, &g_flagsA);
     Fsm_SetDoorTimerStarter(StartDoorTimer);
+    Common_App_Link(&g_elevA, &g_flagsA);
 
     g_commFault          = 0U;
     g_spiMissCount       = 0U;
@@ -558,10 +473,10 @@ void Master_App_Init(void)
     Nvic_EnableIrq(35U);
 
     /* ── EXTI ── */
-    Exti_Init(EXTI_LINE_0, EXTI_PORT_A, EXTI_EDGE_FALLING, Cb_CabinF1);
-    Exti_Init(EXTI_LINE_1, EXTI_PORT_A, EXTI_EDGE_FALLING, Cb_CabinF2);
-    Exti_Init(EXTI_LINE_2, EXTI_PORT_A, EXTI_EDGE_FALLING, Cb_CabinF3);
-    Exti_Init(EXTI_LINE_3, EXTI_PORT_A, EXTI_EDGE_FALLING, Cb_CabinF4);
+    Exti_Init(EXTI_LINE_0, EXTI_PORT_A, EXTI_EDGE_FALLING, Common_Cb_CabinF1);
+    Exti_Init(EXTI_LINE_1, EXTI_PORT_A, EXTI_EDGE_FALLING, Common_Cb_CabinF2);
+    Exti_Init(EXTI_LINE_2, EXTI_PORT_A, EXTI_EDGE_FALLING, Common_Cb_CabinF3);
+    Exti_Init(EXTI_LINE_3, EXTI_PORT_A, EXTI_EDGE_FALLING, Common_Cb_CabinF4);
     Exti_Enable(EXTI_LINE_0);
     Exti_Enable(EXTI_LINE_1);
     Exti_Enable(EXTI_LINE_2);
@@ -580,11 +495,11 @@ void Master_App_Init(void)
     Exti_Enable(EXTI_LINE_8);
     Exti_Enable(EXTI_LINE_9);
 
-    Exti_Init(EXTI_LINE_10, EXTI_PORT_E, EXTI_EDGE_FALLING, Cb_Emergency);
-    Exti_Init(EXTI_LINE_11, EXTI_PORT_E, EXTI_EDGE_FALLING, Cb_FloorS1);
-    Exti_Init(EXTI_LINE_12, EXTI_PORT_E, EXTI_EDGE_FALLING, Cb_FloorS2);
-    Exti_Init(EXTI_LINE_13, EXTI_PORT_E, EXTI_EDGE_FALLING, Cb_FloorS3);
-    Exti_Init(EXTI_LINE_14, EXTI_PORT_E, EXTI_EDGE_FALLING, Cb_FloorS4);
+    Exti_Init(EXTI_LINE_10, EXTI_PORT_E, EXTI_EDGE_FALLING, Common_Cb_Emergency);
+    Exti_Init(EXTI_LINE_11, EXTI_PORT_E, EXTI_EDGE_FALLING, Common_Cb_FloorS1);
+    Exti_Init(EXTI_LINE_12, EXTI_PORT_E, EXTI_EDGE_FALLING, Common_Cb_FloorS2);
+    Exti_Init(EXTI_LINE_13, EXTI_PORT_E, EXTI_EDGE_FALLING, Common_Cb_FloorS3);
+    Exti_Init(EXTI_LINE_14, EXTI_PORT_E, EXTI_EDGE_FALLING, Common_Cb_FloorS4);
     Exti_Enable(EXTI_LINE_10);
     Exti_Enable(EXTI_LINE_11);
     Exti_Enable(EXTI_LINE_12);

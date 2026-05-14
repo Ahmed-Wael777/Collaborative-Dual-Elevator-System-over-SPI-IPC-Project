@@ -43,6 +43,11 @@ typedef struct
 
 void Spi1_Init(uint8 MasterSlave, uint8 ClkPol, uint8 ClkPhase);
 
+/* Blocking - for backward compatibility or simple use cases */
 uint8 Spi1_TransmitReceiveByte(uint8 TxData, uint8* RxData);
+
+/* Non-blocking - Interrupt driven */
+void  Spi1_StartExchange(uint8 *txBuf, uint8 *rxBuf);
+uint8 Spi1_GetExchangeResult(void);
 
 #endif /* SPI_H */

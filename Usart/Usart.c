@@ -15,11 +15,9 @@
 static RingBufferType usart1_rx_ring;
 
 void Usart1_Init(void) {
+    /* TX only — PA9 */
     Gpio_Init(GPIO_A, 9, GPIO_AF, GPIO_PUSH_PULL);
-    Gpio_Init(GPIO_A, 10, GPIO_AF, GPIO_PUSH_PULL);
-    
     Gpio_SetAF(GPIO_A, 9, GPIO_AF7);
-    Gpio_SetAF(GPIO_A, 10, GPIO_AF7);
 
     
     USART1->CR1 &= ~(1 << USART_CR1_M_Pos); // 8-bit word length
@@ -33,8 +31,8 @@ void Usart1_Init(void) {
     /* Enable Transmission block */
     USART1->CR1 |= (1 << USART_CR1_TE_Pos);
 
-    // /* Enable Receive block */
-    USART1->CR1 |= (1 << USART_CR1_RE_Pos);
+    /* RX disabled — PA10 not connected */
+    USART1->CR1 &= ~(1 << USART_CR1_RE_Pos);
     
     
     // RB_Init(&usart1_rx_ring);
